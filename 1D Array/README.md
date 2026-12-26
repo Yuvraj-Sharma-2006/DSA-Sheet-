@@ -1,10 +1,10 @@
-# Total Questions = 43#
- Easy : 8              medium : 31                      Hard : 4               Concept : 0
- leetcode : 40                    gfg : 3                 code 360 : 0
+# Total Questions = 44#
+ Easy : 9              medium : 31                      Hard : 4               Concept : 0
+ leetcode : 41                    gfg : 3                 code 360 : 0
 
-# solve Questions = 43#
- Easy : 8              medium : 31                      Hard : 4               Concept : 0
- leetcode : 40                    gfg : 3                 code 360 : 0
+# solve Questions = 44#
+ Easy : 9              medium : 31                      Hard : 4               Concept : 0
+ leetcode : 41                    gfg : 3                 code 360 : 0
 
 # unsolve Questions = 0#
  Easy : 0              medium : 0                      Hard : 0               Concept : 0
@@ -19,9 +19,9 @@
   Easy : 1             medium : 4                     Hard : 0               Concept : 0
   leetcode : 5                    gfg : 0                 code 360 : 0
 
- # Linear Traversal Questions = 13 #
-  Easy : 2             medium : 11                      Hard : 0               Concept : 0
-  leetcode : 12                    gfg : 1                 code 360 : 0
+ # Linear Traversal Questions = 14 #
+  Easy : 3             medium : 11                      Hard : 0               Concept : 0
+  leetcode : 13                    gfg : 1                 code 360 : 0
 
  # Missing and Duplicate Questions = 5#
   Easy : 2             medium : 3                      Hard : 0               Concept : 0

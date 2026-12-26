@@ -13,11 +13,11 @@
 
 2. # 1D Array Topic #
     # Total Questions = 44#
-      Easy : 8              medium : 32                      Hard : 4               Concept : 0
+      Easy : 9              medium : 31                      Hard : 4               Concept : 0
       leetcode : 41                    gfg : 3                 code 360 : 0
 
     # solve Questions = 44#
-      Easy : 8              medium : 32                      Hard : 4               Concept : 0
+      Easy : 9              medium : 31                      Hard : 4               Concept : 0
       leetcode : 41                    gfg : 3                 code 360 : 0
 
     # unsolve Questions = 0#
@@ -52,13 +52,13 @@
       leetcode : 0                   gfg : 0                 code 360 : 0
 
 5. # Bit Manuplation Topic #
-    # Total Questions = 18 #
-      Easy : 6            medium : 12               Hard : 0               Concept : 0
-      leetcode : 13      gfg : 5                code 360 : 0           interviewbit.com:0 
+    # Total Questions = 20 #
+      Easy : 8            medium : 12               Hard : 0               Concept : 0
+      leetcode : 15      gfg : 5                code 360 : 0           interviewbit.com:0 
 
-     # solve Questions = 18 #
-      Easy : 6            medium : 12                Hard : 1               Concept : 0
-      leetcode : 13      gfg : 5                code 360 : 0           interviewbit.com:0 
+     # solve Questions = 20 #
+      Easy : 8            medium : 12                Hard : 0               Concept : 0
+      leetcode : 15      gfg : 5                code 360 : 0           interviewbit.com:0 
 
      # Unsolve Questions = 0 #
       Easy : 0            medium : 0                 Hard : 0              Concept : 0

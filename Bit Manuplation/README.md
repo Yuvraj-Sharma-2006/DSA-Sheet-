@@ -1,10 +1,10 @@
-# Total Questions = 18 #
-   Easy : 6         medium : 12                     Hard : 0               Concept : 0
-   leetcode : 13                    gfg : 5                 code 360 : 0
+# Total Questions = 20 #
+   Easy : 8         medium : 12                     Hard : 0               Concept : 0
+   leetcode : 15                    gfg : 5                 code 360 : 0
 
-# solve Questions = 18 #
-   Easy : 5            medium : 12                   Hard : 0               Concept : 0
-   leetcode : 13                   gfg : 5                 code 360 : 0
+# solve Questions = 20 #
+   Easy : 8            medium : 12                   Hard : 0               Concept : 0
+   leetcode : 15                   gfg : 5                 code 360 : 0
  
     Name                                 level                         Number on platform
  1. 2s complement                        easy                              Q. gfg
@@ -25,6 +25,8 @@
 16. single number III                    medium                            Q. 260
 17. toggle bits                          easy                              Q. gfg
 18. xor queries of a sub array           medium                            Q. 1310
+19. Number of 1 bits                     easy                              Q. 191
+20. Reverse Bits                         easy                              Q. 190
 
 # unsolve Questions = 0#
    Easy : 0            medium : 0                    Hard : 0               Concept : 0

@@ -1,10 +1,10 @@
-# Total Questions = 13 #
- Easy : 2             medium : 11                      Hard : 0               Concept : 0
- leetcode : 12                    gfg : 1                 code 360 : 0
+# Total Questions = 14 #
+ Easy : 3             medium : 11                      Hard : 0               Concept : 0
+ leetcode : 13                    gfg : 1                 code 360 : 0
 
-# solve Questions = 13 #
- Easy : 2             medium : 11                      Hard : 0               Concept : 0
- leetcode : 12                    gfg : 1                 code 360 : 0
+# solve Questions = 14 #
+ Easy : 3             medium : 11                      Hard : 0               Concept : 0
+ leetcode : 13                    gfg : 1                 code 360 : 0
   
     Name                            level                         Number on platform
   1. pair of song sum               medium                           Q. 1010
@@ -20,7 +20,8 @@
  11. non desending                  medium                           Q. 665
  12. Three sum                      medium                           Q. 15
  13. Three sum closet               medium                           Q. 16
-
+ 14. Toggle Bulbs                   easy                             Q. 3842
+ 
 # unsolve Questions = 0#
  Easy : 0             medium : 0                      Hard : 0               Concept : 0
  leetcode : 0                    gfg : 0                 code 360 : 0
